@@ -1,22 +1,22 @@
 /**
  * Service Worker — SuaraNusantara Studio PWA
- * Naikkan nilai CACHE_NAME (mis. v2, v3) setiap kali Anda memperbarui kode di GitHub
+ * Naikkan nilai CACHE_NAME (mis. v3, v4) setiap kali Anda memperbarui kode di GitHub
  * agar perangkat pengguna otomatis mengambil versi terbaru.
  */
-const CACHE_NAME = "suaranusantara-studio-v1";
+const CACHE_NAME = "suaranusantara-studio-v2";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icons/icon.svg"
+  "./icon.svg"
 ];
 
 const OPTIONAL_ASSETS = [
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-512-maskable.png",
-  "./icons/apple-touch-icon.png"
+  "./icon-192.png",
+  "./icon-512.png",
+  "./icon-512-maskable.png",
+  "./apple-touch-icon.png"
 ];
 
 const ALLOWED_CDN_HOSTS = [
